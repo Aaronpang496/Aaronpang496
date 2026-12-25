@@ -16,7 +16,7 @@
 
 ### ☢️ Biohazard Warning & Developer Lore
 
-> *"Do not press `Ctrl+U` or open DevTools. My entire codebase is a single 15,000-line HTML file typed with two thumbs on an iPad in bed, held together by pure vibes, prayers, and 400 panicked `console.log('BRO PLEASE WORK')` statements."*
+> *"Do not press `Ctrl+U` or open DevTools. My entire codebase is a single 15,000-line HTML file typed with two thumbs (tried with foot but it doesn’t really work) on an iPad in bed, held together by pure vibes, prayers, and 400 panicked `console.log('BRO PLEASE WORK')` statements."*
 
 - 📊 **Official Report Card:** Unit Tests: `0%` • Prisma Uptime: `100%` • My HTML: *legally certified to have fewer bugs than my math exams.*
 - 💸 **Server & Cloud Budget:** `$0.00` (Living rent-free on GitHub Pages and Cloudflare Workers because AWS demanded a credit card and my greatest financial asset is my Octopus card).
