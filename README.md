@@ -1,7 +1,11 @@
 <div align="center">
 
 # 👾 NovaDev (`@Aaronpang496`)
-### *CEO of everything in 1 HTML File • Accidental Prisma Dev • Professional Bug Creator*
+### *CEO of 1 HTML File • Accidental Prisma Dev • Professional Bug Creator*
+
+<a href="https://lounge.ai"><img src="https://lounge.ai" alt="Aaron Pang on AI Lounge" height="28"></a>
+
+<br/>
 
 **[ 🤖 Launch Prisma AI ](https://aaronpang496.github.io/Prisma/)** • **[ 🕹️ Play NovaArcade ](https://aaronpang496.github.io/NovaArcade/)**
 
@@ -9,20 +13,31 @@
 
 ---
 
-### 🚨 Warning Before Reading My Code
+### ☢️ Biohazard Warning & Developer Lore
 
-> *"Desks are overrated. Everything I make is coded on an iPad and iPhone, stuffed into a single HTML file, and held together by pure vibes, hope, and 400 `console.log()` statements."*
+> *"Do not press `Ctrl+U` or open DevTools. My entire codebase is a single 15,000-line HTML file typed with two thumbs on an iPad in bed, held together by pure vibes, prayers, and 400 panicked `console.log('BRO PLEASE WORK')` statements."*
 
-- 🏫 **Day Job:** Surviving Secondary 1 in Hong Kong one homework deadline at a time.
-- 🌙 **Night Job:** Breaking WebGL shaders at 11 PM and using my non-coder classmates as brutal QA testers.
-- 🚀 **Long-Term Plan:** Grow up and start a rocket company—right after I finish my math worksheet.
+- 📊 **Official Report Card:** Unit Tests: `0%` • Prisma Uptime: `100%` • My HTML: *legally certified to have fewer bugs than my math exams.*
+- 💸 **Server & Cloud Budget:** `$0.00` (Living rent-free on GitHub Pages and Cloudflare Workers because AWS demanded a credit card and my greatest financial asset is my Octopus card).
+- 🚇 **Primary User Base:** Bored Silicon Valley founders dodging Zoom calls, and commuters stuck on the Tuen Ma Line pretending to read work emails while secretly grinding high scores on my arcade.
+- 🧪 **Brutal QA Department:** 5 non-coder Form 1 classmates who aggressively stress-test my AI by typing *"make 3D Fortnite with multiplayer and raytracing"* in 6 words and complaining when their iPad turns into a portable toaster.
+- 🥷 **Stealth Engineering:** Every game comes with an emergency mute button and instant tab-close physics for when a teacher walks behind your desk during ICT class.
+- 🚀 **10-Year Plan:** Found a rocket company. **10-Minute Plan:** Finish my Integrated Science worksheet before my mom walks into my room.
 
 ---
 
-### 🎮 What I've Shipped So Far
+### 🎮 Things I Built Instead of Studying
 
-| Project | What It Actually Does | Play / Test |
+| Project | What It Actually Does | Enter At Your Own Risk |
 | :--- | :--- | :--- |
-| **🤖 Prisma AI** | Multi-model AI workspace with auto-routing across free AI providers + a sandboxed Code Library where my classmates try (and fail) to generate *3D Fortnite* in one prompt. | **[Launch Prisma →](https://aaronpang496.github.io/Prisma/)** |
-| **🕹️ NovaArcade** | A 1990s shopping-mall arcade shoved into one browser tab. 24+ zero-download games, math-generated 3D cars, Web Audio synth lasers, and zero "watch an ad for gems" nonsense. | **[Insert Coin →](https://aaronpang496.github.io/NovaArcade/)** |
-| **👻 Ecto Manor & Friends** | Standalone single-file chaos—haunted mansions, grappling hooks, kitchen fires, and zombie survival. | `Spaghetti Code Inside` |
+| **🤖 Prisma AI** | Forces 6 free AI models to fight to the death in the **Free-Tier Hunger Games** so I never pay a cent, plus a maximum-security padded cell that stops my classmates from nuking their browser with `eval()`. | **[Launch Prisma →](https://aaronpang496.github.io/Prisma/)** |
+| **🕹️ NovaArcade** | **62+ zero-download games** shoved into one browser tab. 100% math-generated 3D cars, Web Audio synth explosions, and zero *"Watch a 30-second ad for 5 fake gems"* garbage. *(Volume check strongly advised).* | **[Insert Imaginary Coin →](https://aaronpang496.github.io/NovaArcade/)** |
+| **👻 Ecto Manor & Friends** | Haunted mansions with ghosts who haven't paid rent in 200 years, grappling hooks, kitchen fires, and zombie survival—all trapped inside single-file spaghetti code that even I am afraid to refactor. | `Abandon All Hope` |
+
+---
+
+### 🏆 Questionable Achievements Unlocked
+- `✅` **893 GitHub Contributions** (95% committed at 11:58 PM on a school night with 3% iPad battery left)
+- `✅` **Invited to AI Lounge** (Still 99% sure Ryan Allis misclicked and invited a 12-year-old by accident)
+- `✅` **Zero Frameworks Harmed** (No React, no Docker, no `node_modules` black hole—just raw HTML and audacity)
+- `✅` **Survivor of Secondary 1** (Pending final exam results)
