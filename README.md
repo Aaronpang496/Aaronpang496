@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👾 NovaDev (`@Aaronpang496`)
-### *CEO of 1 HTML File • Accidental Prisma Dev • Professional Bug Creator*
+### *CEO of everything in 1 HTML File • Accidental Prisma Dev • Professional Bug Creator*
 
 <a href="https://lounge.ai/@aaronpang496"><img src="https://lounge.ai/api/badge/aaronpang496" alt="Aaron Pang on AI Lounge" height="28"></a>
 
