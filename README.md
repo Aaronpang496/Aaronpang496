@@ -26,7 +26,7 @@
 
 ---
 
-### 🎮 Things I Built Instead of Studying
+### 🎮 Things I Built Instead of Studying ( I tried )
 
 | Project | What It Actually Does | Enter At Your Own Risk |
 | :--- | :--- | :--- |
