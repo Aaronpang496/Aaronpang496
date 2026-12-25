@@ -32,7 +32,7 @@
 | Project | What It Actually Does | Enter At Your Own Risk |
 | :--- | :--- | :--- |
 | **🤖 Prisma AI** | Forces 6 free AI models to fight to the death in the **Free-Tier Hunger Games** so I never pay a cent, plus a maximum-security padded cell that stops my classmates from nuking their browser with `eval()`. | **[Launch Prisma →](https://aaronpang496.github.io/Prisma/)** |
-| **🕹️ NovaArcade** | **62+ zero-download games** shoved into one browser tab. 100% math-generated 3D cars, Web Audio synth explosions, and zero *"Watch a 30-second ad for 5 fake gems"* garbage. *(Volume check strongly advised).* | **[Insert Imaginary Coin →](https://aaronpang496.github.io/NovaArcade/)** |
+| **🕹️ NovaArcade** | **zero-download games** shoved into one browser tab. 100% math-generated 3D cars, Web Audio synth explosions, and zero *"Watch a 30-second ad for 5 fake gems"* garbage. *(Volume check strongly advised).* | **[Insert Imaginary Coin →](https://aaronpang496.github.io/NovaArcade/)** |
 | **👻 Ecto Manor & Friends** | Haunted mansions with ghosts who haven't paid rent in 200 years, grappling hooks, kitchen fires, and zombie survival—all trapped inside single-file spaghetti code that even I am afraid to refactor. | `Abandon All Hope` |
 
 ---
