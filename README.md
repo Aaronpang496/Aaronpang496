@@ -20,21 +20,33 @@
 
 ---
 
-### 🚀 What I'm Building (Between Homework Deadlines)
+### 🚨 Warning Before Reading My Code
 
-> *"Everything I make is stuffed into a single HTML file held together by pure vibes and `console.log`."*
+> *"Desks are overrated. Everything I make is coded on an iPad and iPhone, stuffed into a single HTML file, and held together by pure vibes, hope, and 400 `console.log()` statements."*
 
-* 🤖 **[Prisma AI](https://aaronpang496.github.io/Prisma/)** — Multi-model AI workspace with automatic free-tier routing (Cloudflare, OpenRouter, GLM, Puter) and a sandboxed Community Code Library where my classmates build and remix games.
-* 🕹️ **[NovaArcade](https://aaronpang496.github.io/NovaArcade/)** — A zero-download, zero-ad 1990s browser arcade featuring 24+ original HTML5/Three.js games, Web Audio synth sound effects, and Supabase cloud leaderboards.
+- 🏫 **Day Job:** Surviving Secondary 1 in Hong Kong one homework deadline at a time.
+- 🌙 **Night Job:** CEO of 1 HTML File, breaking WebGL shaders at 11 PM, and using my non-coder classmates as brutal QA testers.
+- 🚀 **Long-Term Plan:** Grow up and start a rocket company—right after I finish my math worksheet.
 
 ---
 
-### 🛠️ My iPad & Bedroom Desk Stack
+### 🎮 What I've Shipped So Far
+
+| Project | What It Actually Does | Play / Test |
+| :--- | :--- | :--- |
+| **🤖 Prisma AI** | Multi-model AI workspace with auto-routing across free AI providers + a sandboxed Code Library where my classmates try (and fail) to generate *3D Fortnite* in one prompt. | **[Launch Prisma →](https://github.io)** |
+| **🕹️ NovaArcade** | A 1990s shopping-mall arcade shoved into one browser tab. 24+ zero-download games, math-generated 3D cars, Web Audio synth lasers, and zero "watch an ad for gems" nonsense. | **[Insert Coin →](https://github.io)** |
+| **👻 Ecto Manor & Friends** | Standalone single-file chaos—haunted mansions, grappling hooks, kitchen fires, and zombie survival. | **[Browse Repos ↓](#pinned-repositories-wrapper)** |
+
+---
+
+### 🛠️ The "iPad & Bedroom Desk" Tech Stack
 
 <div align="center">
 
 ![HTML5](https://shields.io)
 ![JavaScript](https://shields.io)
+![Three.js](https://shields.io)
 ![Cloudflare](https://shields.io)
 ![Supabase](https://shields.io)
 
