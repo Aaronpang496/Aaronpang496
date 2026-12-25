@@ -19,7 +19,7 @@
 > *"Do not press `Ctrl+U` or open DevTools. My entire codebase is a single 15,000-line HTML file typed with two thumbs (tried with foot but it doesn’t really work) on an iPad in bed, held together by pure vibes, prayers, and 400 panicked `console.log('BRO PLEASE WORK')` statements."*
 
 - 📊 **Official Report Card:** Unit Tests: `0%` • Prisma Uptime: `100%` • My HTML: *legally certified to have fewer bugs than my math exams.*
-- 💸 **Server & Cloud Budget:** `$0.00` (Living rent-free on GitHub Pages and Cloudflare Workers because AWS demanded a credit card and my greatest financial asset is my Octopus card).
+- 💸 **Server & Cloud Budget:** `$0.00` (Living rent-free on GitHub Pages and Cloudflare Workers because AWS demanded a credit card and my greatest financial asset is my $0 Octopus card).
 - 🚇 **Primary User Base:** Bored Silicon Valley founders dodging Zoom calls, and commuters stuck on the Tuen Ma Line pretending to read work emails while secretly grinding high scores on my arcade.
 - 🧪 **Brutal QA Department:** 5 non-coder Form 1 classmates who aggressively stress-test my AI by typing *"make 3D Fortnite with multiplayer and raytracing"* in 6 words and complaining when their iPad turns into a portable toaster.
 - 🥷 **Stealth Engineering:** Every game comes with an emergency mute button and instant tab-close physics for when a teacher walks behind your desk during ICT class.
