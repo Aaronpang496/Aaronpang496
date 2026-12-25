@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👾 NovaDev (`@Aaronpang496`)
-### *CEO of 1 HTML File • Accidental Prisma Dev • Professional Bug Creator*
+### *CEO of everything in 1 HTML File • Accidental Prisma Dev • Professional Bug Creator*
 
 **[ 🤖 Launch Prisma AI ](https://aaronpang496.github.io/Prisma/)** • **[ 🕹️ Play NovaArcade ](https://aaronpang496.github.io/NovaArcade/)**
 
